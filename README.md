@@ -195,19 +195,3 @@ Create demo accounts through the registration form with these example credential
 3. Make your changes
 4. Add tests if applicable
 5. Submit a pull request
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
-## 🆘 Support
-
-If you encounter any issues:
-
-1. Check the [Issues](https://github.com/your-username/mini-linkedin-mongodb/issues) page
-2. Create a new issue with detailed information
-3. Contact: your-email@example.com
-
----
-
-Built with ❤️ using Next.js, MongoDB, and modern web technologies.
